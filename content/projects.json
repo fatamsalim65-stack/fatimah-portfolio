@@ -1,0 +1,1515 @@
+{
+  "projects": [
+    {
+      "slug": "shamikh",
+      "hidden": false,
+      "featured": true,
+      "title": "شامخ",
+      "title_en": "Shamikh",
+      "categories": [
+        "identity",
+        "packaging"
+      ],
+      "project_type": "",
+      "year": "",
+      "status": "",
+      "status_en": "",
+      "summary": "هوية بصرية متكاملة لعلامة سعودية متخصصة في الأزياء الرجالية والثوب السعودي.",
+      "summary_en": "A complete visual identity for a Saudi menswear brand specialising in the Saudi thobe.",
+      "idea": "بُنيت الهوية حول رؤية العلامة: أن تكون رمزًا للأناقة الأصيلة والفخامة المعاصرة في عالم الثوب الرجالي، مع قيم الأصالة والجودة والإتقان والأناقة والثقة كما وردت في دليل الهوية.",
+      "idea_en": "The identity is built around the brand vision stated in its guide: a symbol of authentic elegance and contemporary luxury in menswear, guided by authenticity, quality, craftsmanship, elegance and trust.",
+      "visual_direction": "أخضر بترولي وذهبي هادئ على أرضية عاجية، مع نمط هندسي مستوحى من الشعار. الخطوط: Montserrat للنصوص اللاتينية وIBM Plex Sans Arabic للنصوص العربية.",
+      "visual_direction_en": "Petrol green and soft gold on an ivory ground, with a geometric pattern derived from the logo. Typefaces: Montserrat for Latin and IBM Plex Sans Arabic for Arabic.",
+      "colors": [
+        {
+          "name": "الأخضر البترولي",
+          "name_en": "Petrol Green",
+          "hex": "#084541"
+        },
+        {
+          "name": "الذهبي الهادئ",
+          "name_en": "Soft Gold",
+          "hex": "#C5A16A"
+        },
+        {
+          "name": "العاجي",
+          "name_en": "Ivory",
+          "hex": "#F5F1E8"
+        },
+        {
+          "name": "الأسود الفحمي",
+          "name_en": "Charcoal Black",
+          "hex": "#111111"
+        }
+      ],
+      "fonts": [
+        "Montserrat",
+        "IBM Plex Sans Arabic"
+      ],
+      "role": "",
+      "role_en": "",
+      "deliverables": [
+        "دليل الهوية البصرية",
+        "الشعار ونسخه",
+        "نظام الألوان والخطوط",
+        "النمط الزخرفي",
+        "القرطاسية وبطاقات العمل",
+        "الأكياس والعلب والتغليف",
+        "بطاقات التعليق والملصقات",
+        "واجهة المتجر واللوحات",
+        "تصاميم الموقع والتطبيق والتواصل الاجتماعي"
+      ],
+      "deliverables_en": [
+        "Brand guidelines",
+        "Logo and versions",
+        "Colour and type system",
+        "Pattern",
+        "Stationery and business cards",
+        "Bags, boxes and packaging",
+        "Hang tags and stickers",
+        "Storefront and signage",
+        "Website, app and social media designs"
+      ],
+      "accent": "#084541",
+      "cover": "media/shamikh/page-01.webp",
+      "card_image": "media/shamikh/page-01-thumb.webp",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "media/shamikh/page-01.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-02.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-03.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-04.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-05.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-06.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-07.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-08.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-09.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-10.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-11.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-12.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-13.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-14.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-15.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-16.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-17.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-18.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-19.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-20.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-21.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-22.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-23.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-24.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-25.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-26.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-27.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-28.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-29.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-30.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-31.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-32.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-33.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-34.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-35.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/shamikh/page-37.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        }
+      ],
+      "files": [],
+      "card_video": ""
+    },
+    {
+      "slug": "warbeela",
+      "hidden": false,
+      "featured": true,
+      "title": "وربيلا",
+      "title_en": "Warbeela",
+      "categories": [
+        "identity",
+        "campaigns",
+        "social",
+        "motion"
+      ],
+      "project_type": "",
+      "year": "2026",
+      "status": "",
+      "status_en": "",
+      "summary": "هوية بصرية وحملة متكاملة لعلامة متخصصة في كب كيك الورد والهدايا.",
+      "summary_en": "A visual identity and full campaign for a brand specialising in rose cupcakes and gifts.",
+      "idea": "حين يتحوّل الورد إلى هدية تُذاق: جمال الورد، وحلاوة الكب كيك، ومشاعر الإهداء. شخصية العلامة راقية ورقيقة في تفاصيلها، دافئة ومبهجة في ألوانها، ومبتكرة في طريقة الإهداء. الشعار اللفظي: «وردة تُهدى.. وحلاوة تُذاق».",
+      "idea_en": "When a rose becomes a gift you can taste: the beauty of roses, the sweetness of cupcakes and the feeling of giving. Refined and delicate in detail, warm and joyful in colour. Tagline: “A rose to give, a sweetness to taste.”",
+      "visual_direction": "برقوقي داكن ووردي غباري مع أخضر مريمي وعاجي دافئ. خط Baloo Bhaijaan 2 للعناوين والعبارات الإعلانية، وIBM Plex Sans Arabic للنصوص والتفاصيل.",
+      "visual_direction_en": "Dark plum and dusty rose with sage green and warm ivory. Baloo Bhaijaan 2 for headlines and taglines, IBM Plex Sans Arabic for body text.",
+      "colors": [
+        {
+          "name": "برقوقي داكن",
+          "name_en": "Dark Plum",
+          "hex": "#581A33"
+        },
+        {
+          "name": "وردي غباري",
+          "name_en": "Dusty Rose",
+          "hex": "#BC677F"
+        },
+        {
+          "name": "أخضر مريمي",
+          "name_en": "Sage Green",
+          "hex": "#889574"
+        },
+        {
+          "name": "عاجي دافئ",
+          "name_en": "Warm Ivory",
+          "hex": "#F8F2E9"
+        }
+      ],
+      "fonts": [
+        "Baloo Bhaijaan 2",
+        "IBM Plex Sans Arabic"
+      ],
+      "role": "",
+      "role_en": "",
+      "deliverables": [
+        "البريف",
+        "الشعار ونسخه",
+        "الألوان والخطوط ودليل الهوية",
+        "المود بورد",
+        "الاتجاه الفني",
+        "ستوري بورد الموشن",
+        "كاركتر شيت المنتج",
+        "لوحة تصوير المتجر",
+        "غلاف و10 منشورات للتواصل الاجتماعي",
+        "حملة إعلانية من 7 تصاميم",
+        "فيلم دعائي",
+        "موشن جرافيك"
+      ],
+      "deliverables_en": [
+        "Brief",
+        "Logo and versions",
+        "Colours, type and brand guide",
+        "Mood boards",
+        "Art direction",
+        "Motion storyboard",
+        "Product character sheet",
+        "Store shoot board",
+        "Social cover and 10 posts",
+        "7-piece ad campaign",
+        "Promotional film",
+        "Motion graphic"
+      ],
+      "accent": "#581A33",
+      "cover": "media/warbeela/campaign-01.webp",
+      "card_image": "media/warbeela/post-01-thumb.webp",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "media/warbeela/logo.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/logo-dark.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/colors-type.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/moodboard-1.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/moodboard-2.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/art-direction.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/storyboard.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/product-sheet.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/store-board.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "video",
+          "src": "media/warbeela/film.mp4",
+          "poster": "media/warbeela/film-poster.webp",
+          "caption": "الفيلم الدعائي",
+          "caption_en": "Promotional film",
+          "layout": "full"
+        },
+        {
+          "type": "video",
+          "src": "media/warbeela/motion.mp4",
+          "poster": "media/warbeela/motion-poster.webp",
+          "caption": "الموشن جرافيك",
+          "caption_en": "Motion graphic",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/social-cover.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/post-01.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/post-02.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/post-03.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/post-04.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/post-05.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/post-06.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/post-07.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/post-08.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/post-09.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/post-10.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/campaign-01.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/campaign-02.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/campaign-03.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/campaign-04.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/campaign-05.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/campaign-06.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/warbeela/campaign-07.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        }
+      ],
+      "files": [
+        {
+          "label": "دليل الهوية البصرية (PDF)",
+          "label_en": "Brand guidelines (PDF)",
+          "file": "media/warbeela/brand-guide.pdf"
+        }
+      ],
+      "card_video": ""
+    },
+    {
+      "slug": "bidayah",
+      "hidden": false,
+      "featured": true,
+      "title": "بداية",
+      "title_en": "Bidayah",
+      "categories": [
+        "campaigns",
+        "social"
+      ],
+      "project_type": "",
+      "year": "",
+      "status": "",
+      "status_en": "",
+      "summary": "حملة تواصل اجتماعي لـ«بداية للتدريب والتطوير»، بأسلوب سينمائي وإضاءة ذهبية.",
+      "summary_en": "A cinematic social media campaign for Bidayah Training & Development.",
+      "idea": "كل تصميم يحمل رسالة واحدة عن التعلّم والتطوير: ابدأ خطوتك، طوّر مهاراتك، القيادة تبدأ بقرار، الوقت هو فرصتك، تعلّم اليوم واصنع غدك، المستقبل لمن يتعلّم، وخطوتك الأولى تبدأ هنا.",
+      "idea_en": "Each design carries one message about learning and growth: take your first step, grow your skills, leadership starts with a decision, time is your opportunity, and the future belongs to those who learn.",
+      "visual_direction": "أخضر داكن وذهبي، مع مشاهد رمزية (درج، باب ومفتاح، بوصلة، ساعة، شجرة) تقود العين إلى الشعار والرسالة.",
+      "visual_direction_en": "Deep green and gold, with symbolic scenes (stairs, a door and key, a compass, a clock, a tree) that lead the eye to the logo and message.",
+      "colors": [],
+      "fonts": [],
+      "role": "",
+      "role_en": "",
+      "deliverables": [
+        "7 منشورات بمقاس 4:5"
+      ],
+      "deliverables_en": [
+        "7 posts in 4:5"
+      ],
+      "accent": "#0F4A43",
+      "cover": "media/bidayah/launch.webp",
+      "card_image": "media/bidayah/launch-thumb.webp",
+      "card_video": "",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "media/bidayah/launch.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/bidayah/skills.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/bidayah/leadership.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/bidayah/time.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/bidayah/impact.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/bidayah/ai.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/bidayah/enroll.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        }
+      ],
+      "files": []
+    },
+    {
+      "slug": "athar",
+      "hidden": false,
+      "featured": true,
+      "title": "أثر",
+      "title_en": "Athar",
+      "categories": [
+        "campaigns"
+      ],
+      "project_type": "",
+      "year": "",
+      "status": "",
+      "status_en": "",
+      "summary": "سلسلة إعلانات لعطر منزلي (Home Fragrance) بعبارة «الرائحة تترك أثرًا»، في أجواء صحراوية دافئة وإضاءة ذهبية.",
+      "summary_en": "An ad series for a home fragrance, “a scent leaves a trace”, set in warm desert light.",
+      "idea": "",
+      "idea_en": "",
+      "visual_direction": "",
+      "visual_direction_en": "",
+      "colors": [],
+      "fonts": [],
+      "role": "",
+      "role_en": "",
+      "deliverables": [
+        "ملصقات إعلانية بزوايا وإضاءات مختلفة"
+      ],
+      "deliverables_en": [
+        "Ad posters in several angles and lighting moods"
+      ],
+      "accent": "#3A2A20",
+      "cover": "media/athar/golden-light.webp",
+      "card_image": "media/athar/sunlight-thumb.webp",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "media/athar/poster.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/athar/poster-2.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/athar/sunlight.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/athar/desert-warmth.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/athar/desert-top.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/athar/golden-light.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        }
+      ],
+      "files": [],
+      "card_video": ""
+    },
+    {
+      "slug": "masar",
+      "hidden": false,
+      "featured": true,
+      "title": "مسار",
+      "title_en": "Masar",
+      "categories": [
+        "campaigns",
+        "social",
+        "motion"
+      ],
+      "project_type": "",
+      "year": "",
+      "status": "",
+      "status_en": "",
+      "summary": "حملة إعلانية وتصاميم تواصل اجتماعي تدعو لاكتشاف وجهات محلية، من جبال الجنوب إلى سواحل البحر الأحمر.",
+      "summary_en": "An ad campaign and social media series inviting people to discover local destinations, from the southern mountains to the Red Sea coast.",
+      "idea": "كل تصميم يطرح سؤالًا قصيرًا عن نوع العطلة (طبيعة، بحر، تجربة جديدة) ويجيب عنه بوجهة، تحت فكرة «عطلتك لها مسار».",
+      "idea_en": "Each design asks a short question about the kind of holiday (nature, sea, something new) and answers it with a destination, under the idea “your holiday has a path”.",
+      "visual_direction": "",
+      "visual_direction_en": "",
+      "colors": [],
+      "fonts": [],
+      "role": "",
+      "role_en": "",
+      "deliverables": [
+        "منشورات سلسلة (كاروسيل)",
+        "تصاميم بمقاس 4:5",
+        "ملصقات إعلانية",
+        "فيديو عرض للتصاميم"
+      ],
+      "deliverables_en": [
+        "Carousel post series",
+        "4:5 designs",
+        "Ad posters",
+        "Design showcase video"
+      ],
+      "accent": "#8A5A2B",
+      "cover": "media/masar/post-2.webp",
+      "card_image": "media/masar/post-2-thumb.webp",
+      "gallery": [
+        {
+          "type": "video",
+          "src": "media/masar/carousel.mp4",
+          "poster": "media/masar/carousel-poster.webp",
+          "caption": "عرض متحرك للتصاميم",
+          "caption_en": "Animated showcase",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/masar/poster-canyon.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/masar/poster-road.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/masar/poster-valley.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/masar/post-1.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/masar/post-2.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/masar/post-3.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/masar/post-4.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/masar/post-5.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/masar/post-6.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/masar/artboard-1.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/masar/artboard-2.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/masar/artboard-3.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/masar/artboard-4.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/masar/campaign-poster.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        }
+      ],
+      "files": [],
+      "card_video": "media/masar/carousel.mp4"
+    },
+    {
+      "slug": "somatcha",
+      "hidden": false,
+      "featured": true,
+      "title": "سو ماتشا",
+      "title_en": "soMatcha",
+      "categories": [
+        "social",
+        "campaigns",
+        "motion"
+      ],
+      "project_type": "",
+      "year": "",
+      "status": "",
+      "status_en": "",
+      "summary": "تصاميم تواصل اجتماعي وبانرات عريضة لإطلاق ثلاث نكهات ماتشا: الأصلي والورد واللافندر.",
+      "summary_en": "Social media designs and wide banners launching three matcha flavours: original, rose and lavender.",
+      "idea": "",
+      "idea_en": "",
+      "visual_direction": "",
+      "visual_direction_en": "",
+      "colors": [],
+      "fonts": [],
+      "role": "",
+      "role_en": "",
+      "deliverables": [
+        "منشورات لكل نكهة",
+        "بانرات عريضة",
+        "الصورة الرئيسية للحملة (KV)",
+        "فيديو عرض للتصاميم"
+      ],
+      "deliverables_en": [
+        "A post for each flavour",
+        "Wide banners",
+        "Campaign key visual",
+        "Design showcase video"
+      ],
+      "accent": "#3F6B55",
+      "cover": "media/somatcha/wide-trio.webp",
+      "card_image": "media/somatcha/trio-thumb.webp",
+      "gallery": [
+        {
+          "type": "video",
+          "src": "media/somatcha/carousel.mp4",
+          "poster": "media/somatcha/carousel-poster.webp",
+          "caption": "عرض متحرك للتصاميم",
+          "caption_en": "Animated showcase",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/somatcha/kv-campaign.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/somatcha/wide-onthego.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/somatcha/wide-friends.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/somatcha/royal-blend.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/somatcha/wide-classic.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/somatcha/wide-rose.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/somatcha/wide-lavender.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/somatcha/wide-trio.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/somatcha/wide-banner.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "image",
+          "src": "media/somatcha/original.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/somatcha/green.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/somatcha/rose.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/somatcha/lavender.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/somatcha/trio.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        }
+      ],
+      "files": [],
+      "card_video": "media/somatcha/carousel.mp4"
+    },
+    {
+      "slug": "chocolate",
+      "hidden": false,
+      "featured": true,
+      "title": "إعلانات الشوكولاتة",
+      "title_en": "Chocolate ads",
+      "categories": [
+        "campaigns",
+        "motion"
+      ],
+      "project_type": "personal",
+      "year": "",
+      "status": "تصاميم تجريبية",
+      "status_en": "Experimental designs",
+      "summary": "صور وفيديوهات إعلانية لمنتجات شوكولاتة وآيس كريم وبسكويت، تعتمد على الحركة ورذاذ الشوكولاتة والإضاءة الدافئة.",
+      "summary_en": "Advertising stills and videos for chocolate, ice cream and biscuit products, built on motion, chocolate splashes and warm light.",
+      "idea": "",
+      "idea_en": "",
+      "visual_direction": "",
+      "visual_direction_en": "",
+      "colors": [],
+      "fonts": [],
+      "role": "",
+      "role_en": "",
+      "deliverables": [
+        "ملصقات إعلانية",
+        "فيديوهات إعلانية قصيرة"
+      ],
+      "deliverables_en": [
+        "Ad posters",
+        "Short ad videos"
+      ],
+      "accent": "#4A2A18",
+      "cover": "media/chocolate/icecream-wide.webp",
+      "card_image": "media/chocolate/icecream-thumb.webp",
+      "card_video": "media/chocolate/icecream-1.mp4",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "media/chocolate/icecream-wide.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        },
+        {
+          "type": "video",
+          "src": "media/chocolate/icecream-1.mp4",
+          "poster": "media/chocolate/icecream-1-poster.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "video",
+          "src": "media/chocolate/icecream-2.mp4",
+          "poster": "media/chocolate/icecream-2-poster.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/chocolate/icecream.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/chocolate/biscuit.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "video",
+          "src": "media/chocolate/biscuit.mp4",
+          "poster": "media/chocolate/biscuit-poster.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "video",
+          "src": "media/chocolate/twix.mp4",
+          "poster": "media/chocolate/twix-poster.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/chocolate/twix.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "video",
+          "src": "media/chocolate/caramel.mp4",
+          "poster": "media/chocolate/caramel-poster.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        }
+      ],
+      "files": []
+    },
+    {
+      "slug": "drinks",
+      "hidden": false,
+      "featured": false,
+      "title": "إعلانات المشروبات",
+      "title_en": "Drink ads",
+      "categories": [
+        "campaigns",
+        "motion",
+        "packaging"
+      ],
+      "project_type": "personal",
+      "year": "",
+      "status": "تصاميم تجريبية",
+      "status_en": "Experimental designs",
+      "summary": "ملصقات وفيديوهات إعلانية لمشروبات: مانجو فريش، وجوافا سيبو، وعصير الكرز.",
+      "summary_en": "Ad posters and videos for drinks: Mango Fresh, SIPPO guava and a cherry juice.",
+      "idea": "",
+      "idea_en": "",
+      "visual_direction": "",
+      "visual_direction_en": "",
+      "colors": [],
+      "fonts": [],
+      "role": "",
+      "role_en": "",
+      "deliverables": [
+        "ملصقات إعلانية",
+        "فيديوهات إعلانية قصيرة"
+      ],
+      "deliverables_en": [
+        "Ad posters",
+        "Short ad videos"
+      ],
+      "accent": "#B8323F",
+      "cover": "media/drinks/mango.webp",
+      "card_image": "media/drinks/mango-thumb.webp",
+      "card_video": "media/drinks/cherry-2.mp4",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "media/drinks/mango.webp",
+          "caption": "مانجو فريش",
+          "caption_en": "Mango Fresh",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/drinks/sippo.webp",
+          "caption": "سيبو",
+          "caption_en": "SIPPO",
+          "layout": "half"
+        },
+        {
+          "type": "video",
+          "src": "media/drinks/cherry-1.mp4",
+          "poster": "media/drinks/cherry-1-poster.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "video",
+          "src": "media/drinks/cherry-2.mp4",
+          "poster": "media/drinks/cherry-2-poster.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        }
+      ],
+      "files": []
+    },
+    {
+      "slug": "desserts",
+      "hidden": false,
+      "featured": false,
+      "title": "الحلويات والمقاهي",
+      "title_en": "Desserts & cafés",
+      "categories": [
+        "motion",
+        "social"
+      ],
+      "project_type": "personal",
+      "year": "",
+      "status": "تصاميم تجريبية",
+      "status_en": "Experimental designs",
+      "summary": "مشاهد متحركة لحلويات ومقهى، بلقطات قريبة وحركة كاميرا هادئة، مع عرض لمنشور على إنستغرام.",
+      "summary_en": "Motion scenes of desserts and a café, with close-ups and calm camera moves, plus an Instagram post mockup.",
+      "idea": "",
+      "idea_en": "",
+      "visual_direction": "",
+      "visual_direction_en": "",
+      "colors": [],
+      "fonts": [],
+      "role": "",
+      "role_en": "",
+      "deliverables": [
+        "فيديوهات قصيرة",
+        "تصميم ملصق",
+        "عرض منشور تواصل اجتماعي"
+      ],
+      "deliverables_en": [
+        "Short videos",
+        "Poster",
+        "Social post mockup"
+      ],
+      "accent": "#B0496B",
+      "cover": "media/desserts/sweet-treats.webp",
+      "card_image": "media/desserts/sweet-treats-thumb.webp",
+      "card_video": "media/desserts/stack.mp4",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "media/desserts/sweet-treats.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "video",
+          "src": "media/desserts/stack.mp4",
+          "poster": "media/desserts/stack-poster.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "video",
+          "src": "media/desserts/cheesecake-1.mp4",
+          "poster": "media/desserts/cheesecake-1-poster.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "video",
+          "src": "media/desserts/cheesecake-2.mp4",
+          "poster": "media/desserts/cheesecake-2-poster.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "video",
+          "src": "media/desserts/cafe-social.mp4",
+          "poster": "media/desserts/cafe-social-poster.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "half"
+        }
+      ],
+      "files": []
+    },
+    {
+      "slug": "posters",
+      "hidden": false,
+      "featured": false,
+      "title": "ملصقات إعلانية",
+      "title_en": "Ad posters",
+      "categories": [
+        "campaigns",
+        "typography"
+      ],
+      "project_type": "personal",
+      "year": "",
+      "status": "تصاميم تجريبية",
+      "status_en": "Experimental designs",
+      "summary": "مجموعة ملصقات إعلانية لمنتجات وفعاليات مختلفة، لكل منها أسلوب طباعي وبصري خاص.",
+      "summary_en": "A set of posters for different products and events, each with its own type and visual style.",
+      "idea": "",
+      "idea_en": "",
+      "visual_direction": "",
+      "visual_direction_en": "",
+      "colors": [],
+      "fonts": [],
+      "role": "",
+      "role_en": "",
+      "deliverables": [],
+      "deliverables_en": [],
+      "accent": "#1F2A3A",
+      "cover": "media/posters/velo.webp",
+      "card_image": "media/posters/velo-thumb.webp",
+      "card_video": "",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "media/posters/velo.webp",
+          "caption": "VELO — حذاء رياضي",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/posters/halo.webp",
+          "caption": "HALO — سماعات",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/posters/carshield.webp",
+          "caption": "كارشيلد — حماية الطلاء",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/posters/look-at-me.webp",
+          "caption": "LOOK AT ME",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/posters/grand-prix.webp",
+          "caption": "مهرجان الجائزة الكبرى",
+          "caption_en": "",
+          "layout": "half"
+        },
+        {
+          "type": "image",
+          "src": "media/posters/retro-party.webp",
+          "caption": "حفلة ريترو",
+          "caption_en": "",
+          "layout": "half"
+        }
+      ],
+      "files": []
+    },
+    {
+      "slug": "nawah",
+      "hidden": false,
+      "featured": false,
+      "title": "نواة",
+      "title_en": "Nawah",
+      "categories": [
+        "campaigns"
+      ],
+      "project_type": "",
+      "year": "",
+      "status": "",
+      "status_en": "",
+      "summary": "تصميم إعلاني لعلامة تمور سعودية فاخرة: «هدية تبدأ من الأصالة».",
+      "summary_en": "An advertising design for a premium Saudi dates brand.",
+      "idea": "",
+      "idea_en": "",
+      "visual_direction": "",
+      "visual_direction_en": "",
+      "colors": [],
+      "fonts": [],
+      "role": "",
+      "role_en": "",
+      "deliverables": [],
+      "deliverables_en": [],
+      "accent": "#5A3A22",
+      "cover": "media/nawah/banner.webp",
+      "card_image": "media/nawah/banner-thumb.webp",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "media/nawah/banner.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        }
+      ],
+      "files": [],
+      "card_video": ""
+    },
+    {
+      "slug": "eid-dates",
+      "hidden": false,
+      "featured": false,
+      "title": "توزيعات العيد",
+      "title_en": "Eid giveaways",
+      "categories": [
+        "packaging"
+      ],
+      "project_type": "",
+      "year": "",
+      "status": "",
+      "status_en": "",
+      "summary": "تصميم تغليف لتوزيعات تمر فاخر بمناسبة العيد.",
+      "summary_en": "Packaging for premium Eid date giveaways.",
+      "idea": "",
+      "idea_en": "",
+      "visual_direction": "",
+      "visual_direction_en": "",
+      "colors": [],
+      "fonts": [],
+      "role": "",
+      "role_en": "",
+      "deliverables": [],
+      "deliverables_en": [],
+      "accent": "#2E5741",
+      "cover": "media/eid-dates/scene.webp",
+      "card_image": "media/eid-dates/scene-thumb.webp",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "media/eid-dates/scene.webp",
+          "caption": "",
+          "caption_en": "",
+          "layout": "full"
+        }
+      ],
+      "files": [],
+      "card_video": ""
+    }
+  ]
+}

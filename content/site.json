@@ -1,0 +1,108 @@
+{
+  "hero_title": "أحوّل الأفكار إلى هويات بصرية تحمل معنى وتترك أثرًا",
+  "hero_title_en": "I turn ideas into visual identities that carry meaning and leave a mark",
+  "hero_intro": "مصممة جرافيك مهتمة بالهوية البصرية والشعارات والتصميم الرقمي والمطبوع. أستمتع بتحويل الأفكار إلى لغة بصرية واضحة ومتكاملة، مع اهتمام خاص بالألوان والخطوط والتكوين والتفاصيل.",
+  "hero_intro_en": "A graphic designer focused on visual identity, logos, and digital and print design. I enjoy turning ideas into a clear, cohesive visual language, with special care for colour, type, composition and detail.",
+  "name": "فاطمة سالم عوض العوبثاني",
+  "name_en": "Fatimah Salem Awad Al-Awbathani",
+  "role": "مصممة جرافيك",
+  "role_en": "Graphic Designer",
+  "about_text": "أنا فاطمة، مصممة جرافيك. أعمل على تطوير أعمالي في تصميم الشعارات والهويات البصرية والتصميم الرقمي والمطبوع. أهتم بأن تكون لكل فكرة لغة بصرية واضحة ومترابطة، من اختيار الألوان والخطوط إلى طريقة عرض التصميم وتطبيقاته. أستخدم Adobe Illustrator وPhotoshop وInDesign، وأطوّر معرفتي في تصميم المواقع وصناعة المحتوى والتسويق الرقمي.",
+  "about_text_en": "I'm Fatimah, a graphic designer. I keep developing my work in logo design, visual identity, and digital and print design. I care that every idea has a clear, connected visual language, from the choice of colours and typefaces to how a design and its applications are presented. I work with Adobe Illustrator, Photoshop and InDesign, and I'm growing my knowledge of web design, content creation and digital marketing.",
+  "show_skills": true,
+  "skills": [
+    {
+      "ar": "مبادئ التصميم الجرافيكي",
+      "en": "Graphic design principles",
+      "show": true
+    },
+    {
+      "ar": "بناء الهوية البصرية",
+      "en": "Visual identity",
+      "show": true
+    },
+    {
+      "ar": "تصميم الشعارات",
+      "en": "Logo design",
+      "show": true
+    },
+    {
+      "ar": "التصميم الرقمي والمطبوع",
+      "en": "Digital and print design",
+      "show": true
+    },
+    {
+      "ar": "صناعة المحتوى والتسويق الرقمي",
+      "en": "Content creation and digital marketing",
+      "show": true
+    },
+    {
+      "ar": "تصميم المواقع باستخدام Wix",
+      "en": "Web design with Wix",
+      "show": true
+    },
+    {
+      "ar": "إدارة المشاريع وحل المشكلات",
+      "en": "Project management and problem solving",
+      "show": true
+    },
+    {
+      "ar": "Adobe Illustrator وPhotoshop وInDesign",
+      "en": "Adobe Illustrator, Photoshop and InDesign",
+      "show": true
+    }
+  ],
+  "email": "F.200108010@gmail.com",
+  "phone": "0537195799",
+  "phone_intl": "+966537195799",
+  "social": [],
+  "intro_animation": true,
+  "services_tags": [
+    {
+      "ar": "هوية بصرية",
+      "en": "Visual identity"
+    },
+    {
+      "ar": "شعارات",
+      "en": "Logos"
+    },
+    {
+      "ar": "حملات إعلانية",
+      "en": "Ad campaigns"
+    },
+    {
+      "ar": "تواصل اجتماعي",
+      "en": "Social media"
+    },
+    {
+      "ar": "موشن",
+      "en": "Motion"
+    }
+  ],
+  "process": [
+    {
+      "ar": "أفهم الفكرة",
+      "en": "Understand",
+      "text": "أبدأ بفهم النشاط والجمهور والهدف قبل أي رسم.",
+      "text_en": "I start by understanding the business, the audience and the goal before drawing anything."
+    },
+    {
+      "ar": "أبني اللغة البصرية",
+      "en": "Build the language",
+      "text": "الألوان والخطوط والتكوين في نظام واحد مترابط.",
+      "text_en": "Colour, type and composition in one connected system."
+    },
+    {
+      "ar": "أصمم التطبيقات",
+      "en": "Apply",
+      "text": "من الشعار إلى المطبوعات والمنشورات والإعلانات والموشن.",
+      "text_en": "From the logo to print, posts, ads and motion."
+    },
+    {
+      "ar": "أسلّم بعناية",
+      "en": "Deliver",
+      "text": "ملفات منظمة ودليل استخدام واضح.",
+      "text_en": "Organised files and a clear usage guide."
+    }
+  ]
+}

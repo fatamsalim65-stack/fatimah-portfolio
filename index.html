@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FATIMAH — فاطمة العوبثاني | مصممة جرافيك</title>
+<meta name="claude:search" content="Personal graphic design portfolio for FATIMAH, a graphic designer. Visitors drag through featured projects, filter the full gallery of identity, campaign, social, packaging and motion work, browse a visual archive, and open a case-study page for each project. Bold oversized Arabic type, espresso and ivory palette, looping video previews, right-to-left layout with an English toggle.">
+<meta name="description" content="بورتفوليو فاطمة العوبثاني (FATIMAH) — مصممة جرافيك: هويات بصرية، شعارات، حملات إعلانية، تواصل اجتماعي وموشن.">
+<link rel="icon" href="brand/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="brand/icon-180.png">
+<meta property="og:title" content="FATIMAH — مصممة جرافيك">
+<meta property="og:image" content="brand/icon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Sans+Arabic:wght@200;300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="home">
+<a class="skip-link" href="#main" data-t="skip_content">تخطَّ إلى المحتوى</a>
+<div class="progress" id="progress"></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span data-t="view_short">عرض</span></div>
+
+<div class="intro" id="intro" hidden>
+  <div class="intro-in">
+    <img class="mark" src="brand/fatimah-logo.png" alt="FATIMAH">
+    <div class="count"><span id="introNum">0</span><i>%</i></div>
+  </div>
+  <button class="skip" id="skip" data-t="skip">تخطي المقدمة</button>
+</div>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="FATIMAH"><img src="brand/fatimah-logo.png" alt="FATIMAH"></a>
+    <button class="menu-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a class="link" href="#work" data-t="nav_work">الأعمال</a>
+      <a class="link" href="#process" data-t="nav_process">طريقتي</a>
+      <a class="link" href="#about" data-t="nav_about">عنّي</a>
+      <a class="link" href="#archive" data-t="nav_archive">الأرشيف</a>
+      <button class="lang" id="langBtn" aria-label="Switch to English">EN</button>
+      <a class="btn solid sm" href="#contact" data-t="nav_cta">تواصل معي</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div>
+    <div class="wrap">
+      <ul class="tags" id="heroTags"></ul>
+      <h1 id="heroTitle">أحوّل الأفكار إلى هويات بصرية تحمل معنى وتترك أثرًا</h1>
+      <div class="hero-foot">
+        <div class="hero-copy">
+          <p class="lead" id="heroIntro">مصممة جرافيك مهتمة بالهوية البصرية والشعارات والتصميم الرقمي والمطبوع.</p>
+          <div class="actions">
+            <a class="btn solid" href="#work"><span data-t="cta_work">استكشف أعمالي</span> <span class="arr" aria-hidden="true">←</span></a>
+            <a class="btn" href="#about" data-t="cta_about">تعرّف عليّ</a>
+            <a class="btn" href="#contact" data-t="cta_contact">تواصل معي</a>
+          </div>
+        </div>
+        <div class="stats" id="stats"></div>
+        <a class="reel" id="reel" href="#featured" aria-label="مختارات متحركة"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED (drag) -->
+  <section class="featured" id="featured" aria-label="مختارات">
+    <div class="wrap fhead">
+      <div><span class="kicker">Selected work</span><h2 class="h2" data-t="featured">مختارات من أعمالي</h2></div>
+      <div class="fctl"><span class="drag-hint" data-t="drag">اسحب لتستعرض الأعمال</span>
+        <button class="round" id="fPrev" aria-label="السابق">→</button><button class="round" id="fNext" aria-label="التالي">←</button></div>
+    </div>
+    <div class="rail" id="rail" tabindex="0"></div>
+  </section>
+
+  <div class="bigmarq" aria-hidden="true"><div class="track" id="marquee"></div></div>
+
+  <!-- ALL WORK -->
+  <section class="block" id="work">
+    <div class="wrap">
+      <div class="head">
+        <div><span class="kicker">All projects</span><h2 class="h2" data-t="work_title">كل الأعمال</h2></div>
+        <div class="wtools">
+          <div class="filters" id="filters" role="group" aria-label="تصفية حسب الفئة"></div>
+          <div class="views" role="group" aria-label="طريقة العرض">
+            <button data-v="grid" aria-pressed="true" data-t="v_grid">شبكة</button>
+            <button data-v="list" aria-pressed="false" data-t="v_list">قائمة</button>
+          </div>
+        </div>
+      </div>
+      <div class="works" id="works"></div>
+      <ol class="plist" id="plist" hidden></ol>
+      <div class="peek" id="peek" aria-hidden="true"><img alt=""></div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="block dark" id="process">
+    <div class="wrap">
+      <div class="head"><div><span class="kicker">Process</span><h2 class="h2" data-t="process_title">كيف أعمل</h2></div></div>
+      <ol class="steps" id="steps"></ol>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="block about" id="about">
+    <div class="wrap">
+      <span class="kicker">About</span>
+      <p class="statement rv" id="aboutText"></p>
+      <div class="about-foot">
+        <div class="logo-card rv"><img src="brand/fatimah-logo.png" alt="FATIMAH"><span id="aboutName"></span></div>
+        <div class="rv"><h3 class="mini" data-t="skills">المهارات</h3><ul class="chips" id="skills"></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARCHIVE -->
+  <section class="block archive dark" id="archive">
+    <div class="wrap">
+      <div class="head"><div><span class="kicker">Archive</span><h2 class="h2" data-t="archive_title">أرشيف بصري</h2></div><p class="sub" data-t="archive_sub">لقطات من كل المشاريع. اضغط على أي صورة لفتح مشروعها.</p></div>
+      <div class="masonry" id="masonry"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="block contact flame" id="contact">
+    <div class="wrap">
+      <span class="kicker">Contact</span>
+      <h2 class="giant" data-t="contact_title">لنصنع شيئًا جميلًا معًا</h2>
+      <a class="mail" id="mailBig" href="mailto:F.200108010@gmail.com">F.200108010@gmail.com</a>
+      <div class="rows">
+        <div><small data-t="email">البريد الإلكتروني</small><a class="ltr link" id="mailLink" href="mailto:F.200108010@gmail.com">F.200108010@gmail.com</a><button class="copy" id="copyMail" data-t="copy">نسخ</button></div>
+        <div><small data-t="phone">الهاتف</small><a class="ltr link" id="phoneLink" href="tel:+966537195799">0537195799</a></div>
+      </div>
+      <div class="actions" id="social" style="margin-top:28px"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="brand/fatimah-logo.png" alt="FATIMAH">
+    <span>© <span id="yr"></span> <span id="footName">فاطمة سالم عوض العوبثاني</span></span>
+    <a class="link" href="#top" data-t="to_top">العودة للأعلى</a>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script>
+/* يلزم لقبول دعوة لوحة الإدارة (Netlify Identity) */
+if (/(invite|recovery|confirmation|email_change)_token=/.test(location.hash)) {
+  const s = document.createElement('script'); s.src = 'https://identity.netlify.com/v1/netlify-identity-widget.js';
+  s.onload = () => netlifyIdentity.on('init', u => { if (!u) netlifyIdentity.on('login', () => { location.href = '/admin/'; }); });
+  document.head.appendChild(s);
+}
+</script>
+</body>
+</html>

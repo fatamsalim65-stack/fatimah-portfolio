@@ -1,0 +1,176 @@
+# =========================================================
+#  لوحة إدارة موقع FATIMAH (Decap CMS)
+#  تحفظ التعديلات مباشرة في مستودع GitHub عبر Netlify،
+#  ثم يُعاد نشر الموقع تلقائيًا خلال دقيقة تقريبًا.
+# =========================================================
+backend:
+  name: git-gateway
+  branch: main
+
+# للتجربة على جهازك: شغّلي  npx decap-server  ثم افتحي  http://localhost:8080/admin/
+local_backend: true
+
+locale: ar
+site_url: /
+display_url: /
+logo_url: /brand/fatimah-logo.png
+
+# مكان حفظ الصور والفيديوهات التي ترفعينها من اللوحة
+media_folder: "media/uploads"
+public_folder: "media/uploads"
+
+collections:
+  # ---------------------------------------------------------
+  - name: works
+    label: "الأعمال"
+    editor: { preview: false }
+    files:
+      - name: projects
+        label: "المشاريع (اسحبي لتغيير الترتيب)"
+        file: "content/projects.json"
+        fields:
+          - name: projects
+            label: "المشاريع"
+            label_singular: "مشروع"
+            widget: list
+            collapsed: true
+            summary: "{{fields.title}} — {{fields.title_en}}"
+            fields:
+              - { name: title, label: "اسم المشروع", widget: string }
+              - { name: title_en, label: "اسم المشروع بالإنجليزية (اختياري)", widget: string, required: false }
+              - { name: slug, label: "الرابط المختصر (حروف إنجليزية صغيرة وشرطة فقط، مثل: my-brand)", widget: string, pattern: ['^[a-z0-9-]+$', "استخدمي حروفًا إنجليزية صغيرة وأرقامًا وشرطة فقط"] }
+              - { name: hidden, label: "إخفاء المشروع من الموقع", widget: boolean, default: false, required: false }
+              - { name: featured, label: "إظهاره في شريط «مختارات من أعمالي»", widget: boolean, default: false, required: false }
+              - name: categories
+                label: "الفئة (يمكن اختيار أكثر من فئة)"
+                widget: select
+                multiple: true
+                options:
+                  - { label: "هويات بصرية وشعارات", value: identity }
+                  - { label: "حملات وإعلانات", value: campaigns }
+                  - { label: "تصاميم التواصل الاجتماعي", value: social }
+                  - { label: "تغليف وموكبات", value: packaging }
+                  - { label: "موشن وفيديو", value: motion }
+                  - { label: "تايبوغرافي", value: typography }
+              - name: project_type
+                label: "نوع المشروع (اتركيه فارغًا إن لم يكن مؤكدًا)"
+                widget: select
+                required: false
+                options:
+                  - { label: "مشروع شخصي", value: personal }
+                  - { label: "مشروع تدريبي", value: training }
+                  - { label: "عمل لعميل", value: client }
+              - { name: year, label: "السنة (اختياري)", widget: string, required: false }
+              - { name: status, label: "حالة المشروع (اختياري)", widget: string, required: false }
+              - { name: status_en, label: "حالة المشروع بالإنجليزية", widget: string, required: false }
+              - { name: cover, label: "صورة الغلاف (تظهر أعلى صفحة المشروع)", widget: image }
+              - { name: card_image, label: "صورة البطاقة في المعرض (اختياري — وإلا تُستخدم صورة الغلاف)", widget: image, required: false }
+              - { name: card_video, label: "فيديو قصير يعمل عند المرور على البطاقة (اختياري، MP4)", widget: file, required: false }
+              - { name: accent, label: "لون المشروع داخل صفحته", widget: color, default: "#49382F", required: false }
+              - { name: summary, label: "وصف موجز (سطر أو سطران)", widget: text, required: false }
+              - { name: summary_en, label: "وصف موجز بالإنجليزية", widget: text, required: false }
+              - { name: idea, label: "الفكرة والهدف", widget: text, required: false }
+              - { name: idea_en, label: "الفكرة والهدف بالإنجليزية", widget: text, required: false }
+              - { name: visual_direction, label: "التوجه البصري", widget: text, required: false }
+              - { name: visual_direction_en, label: "التوجه البصري بالإنجليزية", widget: text, required: false }
+              - name: colors
+                label: "ألوان المشروع"
+                label_singular: "لون"
+                widget: list
+                required: false
+                summary: "{{fields.name}} {{fields.hex}}"
+                fields:
+                  - { name: name, label: "اسم اللون", widget: string, required: false }
+                  - { name: name_en, label: "اسم اللون بالإنجليزية", widget: string, required: false }
+                  - { name: hex, label: "اللون", widget: color }
+              - { name: fonts, label: "الخطوط المستخدمة (افصلي بفاصلة)", widget: list, required: false }
+              - { name: role, label: "دوري في المشروع", widget: text, required: false }
+              - { name: role_en, label: "دوري بالإنجليزية", widget: text, required: false }
+              - { name: deliverables, label: "التطبيقات المنفذة (افصلي بفاصلة)", widget: list, required: false }
+              - { name: deliverables_en, label: "التطبيقات المنفذة بالإنجليزية", widget: list, required: false }
+              - name: gallery
+                label: "صور وفيديوهات المشروع (اسحبي لتغيير الترتيب)"
+                label_singular: "صورة أو فيديو"
+                widget: list
+                required: false
+                summary: "{{fields.type}} — {{fields.src}}"
+                fields:
+                  - name: type
+                    label: "النوع"
+                    widget: select
+                    default: image
+                    options: [ { label: "صورة", value: image }, { label: "فيديو", value: video } ]
+                  - { name: src, label: "الملف (صورة JPG/PNG/WebP أو فيديو MP4)", widget: file }
+                  - { name: poster, label: "صورة مصغّرة للفيديو (اختياري)", widget: image, required: false }
+                  - name: layout
+                    label: "العرض"
+                    widget: select
+                    default: half
+                    options: [ { label: "نصف العرض", value: half }, { label: "كامل العرض", value: full } ]
+                  - { name: caption, label: "تعليق (اختياري)", widget: string, required: false }
+                  - { name: caption_en, label: "تعليق بالإنجليزية", widget: string, required: false }
+              - name: files
+                label: "ملفات للتنزيل (PDF مثلًا)"
+                label_singular: "ملف"
+                widget: list
+                required: false
+                fields:
+                  - { name: label, label: "اسم الزر", widget: string }
+                  - { name: label_en, label: "اسم الزر بالإنجليزية", widget: string, required: false }
+                  - { name: file, label: "الملف", widget: file }
+
+  # ---------------------------------------------------------
+  - name: settings
+    label: "بياناتي والإعدادات"
+    editor: { preview: false }
+    files:
+      - name: site
+        label: "الصفحة الرئيسية، النبذة، التواصل"
+        file: "content/site.json"
+        fields:
+          - { name: hero_title, label: "العنوان الرئيسي", widget: text }
+          - { name: hero_title_en, label: "العنوان الرئيسي بالإنجليزية", widget: text, required: false }
+          - { name: hero_intro, label: "التعريف المختصر", widget: text }
+          - { name: hero_intro_en, label: "التعريف المختصر بالإنجليزية", widget: text, required: false }
+          - name: services_tags
+            label: "كلمات أعلى الصفحة الرئيسية (مجالات عملك)"
+            widget: list
+            summary: "{{fields.ar}}"
+            fields:
+              - { name: ar, label: "بالعربية", widget: string }
+              - { name: en, label: "بالإنجليزية", widget: string, required: false }
+          - name: process
+            label: "قسم «كيف أعمل» (احذفي كل الخطوات لإخفاء القسم)"
+            widget: list
+            summary: "{{fields.ar}}"
+            fields:
+              - { name: ar, label: "عنوان الخطوة", widget: string }
+              - { name: en, label: "عنوان الخطوة بالإنجليزية", widget: string, required: false }
+              - { name: text, label: "الشرح", widget: string }
+              - { name: text_en, label: "الشرح بالإنجليزية", widget: string, required: false }
+          - { name: intro_animation, label: "تشغيل المقدمة المتحركة عند فتح الموقع", widget: boolean, default: true }
+          - { name: name, label: "الاسم الكامل", widget: string }
+          - { name: name_en, label: "الاسم بالإنجليزية", widget: string, required: false }
+          - { name: role, label: "المسمى", widget: string }
+          - { name: role_en, label: "المسمى بالإنجليزية", widget: string, required: false }
+          - { name: about_text, label: "نبذة عني", widget: text }
+          - { name: about_text_en, label: "نبذة عني بالإنجليزية", widget: text, required: false }
+          - { name: show_skills, label: "إظهار قسم المهارات", widget: boolean, default: true }
+          - name: skills
+            label: "المهارات"
+            widget: list
+            summary: "{{fields.ar}}"
+            fields:
+              - { name: ar, label: "بالعربية", widget: string }
+              - { name: en, label: "بالإنجليزية", widget: string, required: false }
+              - { name: show, label: "ظاهر", widget: boolean, default: true }
+          - { name: email, label: "البريد الإلكتروني", widget: string }
+          - { name: phone, label: "رقم الهاتف كما يظهر", widget: string }
+          - { name: phone_intl, label: "رقم الهاتف الدولي للاتصال المباشر (مثل +966…)", widget: string }
+          - name: social
+            label: "حسابات أخرى (اختياري)"
+            widget: list
+            required: false
+            fields:
+              - { name: label, label: "الاسم (مثل Behance)", widget: string }
+              - { name: url, label: "الرابط", widget: string }

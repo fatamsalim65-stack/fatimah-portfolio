@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مشروع — FATIMAH</title>
+<meta name="claude:search" content="A case-study page from the FATIMAH graphic design portfolio. It shows one project with a large cover, the idea, colours and typefaces, the designer's role and deliverables, then a gallery of images and videos with a lightbox and links to the previous and next project.">
+<link rel="icon" href="brand/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="brand/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="project">
+
+<header class="top scrolled" id="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="FATIMAH"><img src="brand/fatimah-logo.png" alt="FATIMAH"></a>
+    <button class="menu-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a class="link" href="index.html#work" data-t="nav_work">الأعمال</a>
+      <a class="link" href="index.html#about" data-t="nav_about">عنّي</a>
+      <a class="link" href="index.html#contact" data-t="nav_contact">تواصل</a>
+      <button class="lang" id="langBtn" aria-label="Switch to English">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main id="main"></main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="عرض الصورة">
+  <img id="lbImg" alt="">
+  <button class="x" id="lbX" aria-label="إغلاق">✕</button>
+  <button class="pv" id="lbPrev" aria-label="السابق">›</button>
+  <button class="nx" id="lbNext" aria-label="التالي">‹</button>
+  <div class="count" id="lbCount"></div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <img src="brand/fatimah-logo.png" alt="FATIMAH">
+    <span>© <span id="yr"></span> <span id="footName">فاطمة سالم عوض العوبثاني</span></span>
+    <a class="link" href="index.html#contact" data-t="nav_contact">تواصل</a>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
